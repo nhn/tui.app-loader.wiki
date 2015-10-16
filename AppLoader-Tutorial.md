@@ -15,6 +15,8 @@ You can create app loader component with next options.
 | name | Application name |
 | ios.scheme | ios app scheme |
 | ios.url | If app is installed, app store url |
+| ios.useIOS9 | Whether IOS9 use to call app but with the alert if the app is not installed. |
+| ios.syncToIOS9 | Whether IOS low version sync to IOS9 option |
 | android.scheme | android app scheme |
 | android.version | support android os version |
 | etcCallback | callback etc environment |
@@ -26,6 +28,8 @@ loader.exec({
   ios: {
       scheme: 'fecheck://', // iphone app scheme
       url: 'itms-apps://itunes.apple.com/app/.....' // app store url
+      useIOS9: false,
+      syncToIOS9: false
   },
   android: {
       scheme: 'intent://home#Intent;scheme=fecheck;package=com.fecheck;end' // android intent uri,
