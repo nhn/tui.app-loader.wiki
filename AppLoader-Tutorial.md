@@ -16,7 +16,7 @@ You can create app loader component with next options.
 |-------|-----------|
 | ios.scheme | IOS app scheme. |
 | ios.url | Fallback url when the app is not installed. |
-| ios.useIOS9 | In IOS9, change location, not iframe. Expose alert if the app is not installed. |
+| ios.useIOS9 | In IOS9, change location, not iframe. Expose alert. |
 | ios.syncToIOS9 | In IOS lower version, change location, not iframe. Expose alert if the app is not installed. |
 | ios.universalLink | Universal links for IOS9. |
 | android.scheme | Android app scheme. |
