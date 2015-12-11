@@ -54,7 +54,7 @@ setTimeout(function() {
 fallback url 지원을 위해서는 별도 우회방법이 필요하게 됨.
 
 1. iframe.src에 scheme 값이 없는 intent uri를 대입. (`intent://open#Intent;scheme=;end`)
-2. fallback url 스펙을 지원하지 않으면 iframe이 에러페이지로 redirect됨
+2. fallback url 스펙을 지원하지 않으면 iframe 페이지가 에러발생으로 깨지게됨.
 3. iframe에서 `load`이벤트가 발생하므로 에러페이지 redirect를 감지할 수 있음.
 4. fallback url 스펙을 지원하지 않는다는것을 확인하면, 실제 intent를 popup으로 수행함.
   1. ***package 파라메타를 제외시켜야함.*** (`intentURI.replace(/package=.*?;/, '')`);
