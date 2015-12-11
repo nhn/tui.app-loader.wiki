@@ -47,9 +47,9 @@ setTimeout(function() {
 ## Chrome for Android 25~40(?)버전<br>(ex - 제조사(삼성, LG, ...) 브라우저)
 > https://developer.chrome.com/multidevice/android/intents <br>
 > Intent URI 스펙을 통한 지원 시작.<br>
-> Intent URI가 잘못되었을 때 페이지가 깨지는 에러 발생
-> `ERR_UNKNOWN_URL_SCHEME`
-> ***그러나 `S.browser_fallback_url` 스펙은 지원되지 않음.***<br>
+> Intent URI가 잘못되었을 때 페이지가 깨지는 에러 발생 <br>
+> `ERR_UNKNOWN_URL_SCHEME`<br>
+> ***`S.browser_fallback_url` 스펙 지원 X***<br>
 
 fallback url 지원을 위해서는 별도 우회방법이 필요하게 됨.
 
