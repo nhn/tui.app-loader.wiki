@@ -125,7 +125,7 @@ if (this.isNotSupportedFallbackURL) {
 ```
 
 <br><br>
-## Chrome for Android 42(?)~ 버전
+## Chromium 42(?)~ 버전
 > https://developer.chrome.com/multidevice/android/intents <br>
 > `S.browser_fallback_url` 지원 O
 
