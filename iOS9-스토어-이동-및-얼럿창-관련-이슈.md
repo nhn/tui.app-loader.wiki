@@ -86,6 +86,6 @@ Timer를 1초로 해도 이슈가 있고, 2초로 해도 이슈가 있음.
 3. 앱 스토어 이동 버튼을 따로 추가
 
     ```html
-    //example
+    <!--example-->
         <a href="https://itunes.apple.com/kr/app/id924292102"><button>Go to app store!</button></a>
     ```
