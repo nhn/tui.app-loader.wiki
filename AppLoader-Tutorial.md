@@ -27,6 +27,7 @@ You can create app loader component with next options.
 Default options
 
 | Name | Default value |
+|------|---------------|
 | notFoundCallback | Move to ios store |
 | timerSet | ios = 2000 <br> android = 800 |
 
