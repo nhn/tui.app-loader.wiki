@@ -1,4 +1,4 @@
-#### intentURI의 스펙은 공식적으로 iframe을 지원하지 않는다고 명시되어있음.
+#### intentURI의 스펙은 공식적으로 iframe을 지원하지 않는다고 명시되어있음..
 
 1. 현재 Chromium 42버전(추정)이상부터 iframe을 통해 app 호출이 가능함. (Chromium-47까지 확인)
 
