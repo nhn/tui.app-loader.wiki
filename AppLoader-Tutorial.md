@@ -1,4 +1,4 @@
-> ### version >= 1.0.1a
+> ### version >= 1.0.2
 
 ### Load required files
 ```html
@@ -19,8 +19,7 @@ You can create app loader component with next options.
 | ios.useIOS9 | In IOS9, change location, not iframe. Expose alert. |
 | ios.syncToIOS9 | In IOS lower version, change location, not iframe. Expose alert if the app is not installed. |
 | ios.universalLink | Universal links for IOS9. |
-| android.scheme | Android app scheme. |
-| android.version | Minimum supporting version for aos. |
+| android.intentURI | Android app scheme. |
 | notFoundCallback | Fallback when the app is not installed. (Will not call if the browser use IntentURI) |
 | etcCallback | Callback for not supporting environment. |
 | timerSet | Times for app loading. |
@@ -28,15 +27,8 @@ You can create app loader component with next options.
 Default options
 
 | Name | Default value |
-|------|-------|
-| name | `''` |
-| ios.scheme | `''` |
-| ios.url | `''` |
-| ios.useIOS9 | `false` |
-| ios.syncToIOS9 | `false` |
-| android.scheme | `''` |
-| notFoundCallback | Move to store |
-| timerSet | ios.short = 1000 <br> ios.long = 2000 <br> android = 300 |
+| notFoundCallback | Move to ios store |
+| timerSet | ios = 2000 <br> android = 800 |
 
 ### Example code
 
@@ -50,14 +42,11 @@ loader.exec({
          universalLink: 'app:///links/'
      },
      android: {
-         scheme: 'intent://home#Intent;scheme=fecheck;package=com.fecheck;end' // android intent uri
+         intentURI: 'intent://home#Intent;scheme=fecheck;package=com.fecheck;end' // android intent uri
      },
      timerSet: {
-         ios: {
-             short: 2000,
-             long: 3000
-         },
-         and: 500
+         ios: 2000,
+         and: 800
      },
      notFoundCallback: function(storeUrl) { // Not found in IOS
          //storeUrl: 'itms-apps://itunes.apple.com/app/.....'
@@ -68,5 +57,3 @@ loader.exec({
      }
 });
 ```
-
-Fill each field for each environment.
