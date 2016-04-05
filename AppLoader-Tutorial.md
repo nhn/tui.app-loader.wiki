@@ -20,6 +20,7 @@ You can create app loader component with next options.
 | ios.syncToIOS9 | In IOS lower version, change location, not iframe. Expose alert if the app is not installed. |
 | ios.universalLink | Universal links for IOS9. |
 | android.intentURI | Android app scheme. |
+| android.useIframe | Force deep linking via iframe. It is not standard. |
 | notFoundCallback | Fallback when the app is not installed. (Will not call if the browser use IntentURI) |
 | etcCallback | Callback for not supporting environment. |
 | timerSet | Times for app loading. |
