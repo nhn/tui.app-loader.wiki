@@ -77,7 +77,7 @@ btn.addEventListener('click', function() {
 Timer를 1초로 해도 이슈가 있고, 2초로 해도 이슈가 있음.
 
 ### 우회방안
-1. Timer를 1초로 설정
+1. Timer설정은 따로 하지 않아도 됨.
 2. `notFoundCallback`은 아무 동작도 하지 않도록 지정
 
     ```js
