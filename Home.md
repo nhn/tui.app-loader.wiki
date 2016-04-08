@@ -9,6 +9,6 @@
 
 * [iOS9 앱 로드시 얼럿, 스토어이동 관련 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/iOS9-%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%9D%B4%EB%8F%99-%EB%B0%8F-%EC%96%BC%EB%9F%BF%EC%B0%BD-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EC%8A%88)
 
-* [iOS9 팝업창에서 앱 로드시 바닥페이지 유지 이슈]()
-
-* [안드로이드 Chrome에서 페이지 로드 후 사용자 액션 없이, 바로 앱을 로드하는 경우 이슈]()
+* [앱 로드 후 기존 페이지 유지 관련 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/%EB%B0%94%EB%8B%A5-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A7%80-%EC%9D%B4%EC%8A%88)
+  * iOS9 팝업창에서 앱 로드
+  * 안드로이드 Chrome에서 페이지 로드 후 사용자 액션 없이, 바로 앱 로드
