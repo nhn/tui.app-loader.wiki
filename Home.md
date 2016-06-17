@@ -12,3 +12,5 @@
 * [앱 로드 후 기존 페이지 유지 관련 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/%EA%B8%B0%EC%A1%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A7%80-%EC%9D%B4%EC%8A%88)
   * iOS9 팝업창에서 앱 로드
   * 안드로이드 Chrome에서 페이지 로드 후 사용자 액션 없이, 바로 앱 로드
+
+* [안드로이드 크롬 버전 별 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A1%AC-%EB%B2%84%EC%A0%84%EB%B3%84-%EC%9D%B4%EC%8A%88-%EC%A0%95%EB%A6%AC)
