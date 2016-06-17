@@ -14,3 +14,5 @@
   * 안드로이드 Chrome에서 페이지 로드 후 사용자 액션 없이, 바로 앱 로드
 
 * [안드로이드 크롬 버전 별 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%81%AC%EB%A1%AC-%EB%B2%84%EC%A0%84%EB%B3%84-%EC%9D%B4%EC%8A%88-%EC%A0%95%EB%A6%AC)
+
+* [웹뷰에서 앱 로더 수행되지 않는 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%9B%B9%EB%B7%B0%EC%97%90%EC%84%9C-%EC%95%B1%EB%A1%9C%EB%8D%94%EA%B0%80-%EC%88%98%ED%96%89%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88)
