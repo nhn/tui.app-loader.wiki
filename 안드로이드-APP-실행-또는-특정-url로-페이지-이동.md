@@ -13,6 +13,7 @@
 * app 미설치 -> 앱 실행하지 않으므로 시간차 2초 미만 -> fallback url 이동 
 
 <br>
+
 #### 구현 이슈
 모바일 크롬 및 기타 브라우저의 각 종류 및 버전별로 구현 방식에 약간의 차이가 있다.<br>
 특히 크롬에서 버전별 구현 방식에 차이가 있는데,<br>
@@ -20,6 +21,7 @@
 그러나 `제조사 브라우저`는 특정 크롬 버전을 커스터마이징하여 구현하고 업데이트가 거의 없어서 문제가 된다.
 
 <br>
+
 ## Chromium ~25, Firefox ~40.
 
 Iframe의 src속성을 이용<br>
@@ -45,6 +47,7 @@ setTimeout(function() {
 ```
 
 <br><br>
+
 ## Chromium 25~42(?)<br>(제조사(삼성, LG, ...)브라우저 포함)
 > https://developer.chrome.com/multidevice/android/intents <br>
 > Intent URI 스펙을 통한 지원 시작.<br>
@@ -63,11 +66,12 @@ fallback url 지원을 위해서는 별도 우회방법이 필요하게 됨.
   2. ***사용자 팝업 수락 필요***
 5. 앱이 설치된경우 popup이 close된다.<br>설치되지 않은경우 popup이 에러페이지로 이동한다.
 6. 앱이 설치되지 않은 경우에는 `unload`이벤트에서 popup.opener가 살아있으므로,<br> opener의 location을 fallback url로 바꿔준다.
-7. 앱이 설치된 경우에는 popup이 닫히고 popup.opener가  null이 된다.
+7. 앱이 설치된 경우에는 popup이 닫히고 popup.opener가 null이 된다.
 
 > *iframe을 먼저 body에 append하고 그 이후 src를 수정하면 크롬브라우저 자체적으로 앱 수행을 차단하므로, 반드시  body에 append하기 전 src를 수정해야 한다.*
 
 <br>
+
 #### Check (`S.browser_fallback_url` 지원여부를 먼저 확인)
 ```js
 var SCHEME_FOR_TEST = 'intent://open#Intent;scheme=;end';
