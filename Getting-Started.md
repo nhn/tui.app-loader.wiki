@@ -45,7 +45,7 @@ As an Android and iOS have a different deep-linking policy, you should set both 
 
 \* - can be used as  a replacement of **android.intentURI**. Android use it as a custom URI scheme.
 
-### Example code
+## Example code
 
 ```javascript
 var appLoader = new tui.AppLoader();
