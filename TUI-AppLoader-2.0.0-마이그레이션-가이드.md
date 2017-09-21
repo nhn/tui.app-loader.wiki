@@ -27,7 +27,7 @@ Deprecated APIs
 - new AppLoader().getOS(): {string}
 - new AppLoader().IsIntentLess(): {boolean}
   
-\* - Check a browser is not a Firefox or a Opera. It can be implemented by `new UAParser().getResult().os.name`
+\* - Check a browser is not a Firefox or a Opera. This can be implemented by `new UAParser().getResult().os.name`
 
 ## Changed naming policies
 
