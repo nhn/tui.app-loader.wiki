@@ -36,3 +36,14 @@ Deprecated APIs
 | namespace | tui.AppLoader | tui.component.m.AppLoader |
 | repository | tui.app-loader | tui.component.m-app-loader | 
 | package name | tui-app-loader | tui-component-m-app-loader |
+
+## change landing logic
+
+### Android
+- deprecated option: `android.useiframe` - Chromium25부터 지원하지 않는 비공식 방식이며, 60버전에서 확인했을 때 동작하지 않아 디프리케이트하였습니다.
+- 우선순위 변경: `intentURI` > `urlScheme`
+- `intentURI`가 설정되어있고, Firefox, Opera 브라우저가 아니라면 intentURI를 사용합니다.
+
+### iOS:
+- deprecated options: `ios.useIOS9`, `ios.syncToIOS9`
+- 랜딩 방식 결정 시 버전만 확인합니다.
