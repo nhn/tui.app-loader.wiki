@@ -36,3 +36,14 @@ Deprecated APIs
 | namespace | tui.AppLoader | tui.component.m.AppLoader |
 | repository | tui.app-loader | tui.component.m-app-loader | 
 | package name | tui-app-loader | tui-component-m-app-loader |
+
+## change landing logic
+
+### Android
+- deprecated option: `android.useiframe` - blocked on Chromium
+- make a priority of intentURI larger than urlScheme
+- use intentURI if option has an intentURI and browser support it (not Firefox or Opera)
+
+### iOS:
+- deprecated options: `ios.useIOS9`, `ios.syncToIOS9`
+- launch app by iOS version only
