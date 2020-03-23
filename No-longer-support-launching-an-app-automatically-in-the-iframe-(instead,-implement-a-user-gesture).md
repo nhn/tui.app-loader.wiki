@@ -6,4 +6,4 @@ According to the [Android Intents with Chrome](https://developer.chrome.com/mult
     1) When the Intent URI is redirected from a typed in URL. 
     2) When the Intent URI is initiated without user gesture.
 
-So, when you use `tui.app-loader` in the iframe, we recommend putting a button in case tui.app-loader does not work properly. See [here](http://nhn.github.io/tui.app-loader/latest/tutorial-example01-basic) for an example of using a button.
+So, when you use `tui-app-loader` in the iframe, we recommend putting a button in case tui.app-loader does not work properly. See [here](http://nhn.github.io/tui.app-loader/latest/tutorial-example01-basic) for an example of using a button.
