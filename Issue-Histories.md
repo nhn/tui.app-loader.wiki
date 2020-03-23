@@ -3,6 +3,8 @@
 
 * [Chromium의 intentURI와 iframe](https://github.com/nhnent/tui.component.m-app-loader/wiki/Chromium%EC%9D%98-intentURI%EC%99%80-iframe)
 
+* [No longer support launching an app automatically in the iframe (instead, implement a user gesture)](https://github.com/nhn/tui.app-loader/wiki/No-longer-support-launching-an-app-automatically-in-the-iframe-(instead,-implement-a-user-gesture))
+
 * [iOS9 앱 로드시 얼럿, 스토어이동 관련 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/iOS9-%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%9D%B4%EB%8F%99-%EB%B0%8F-%EC%96%BC%EB%9F%BF%EC%B0%BD-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EC%8A%88)
 
 * [앱 로드 후 기존 페이지 유지 관련 이슈](https://github.com/nhnent/tui.component.m-app-loader/wiki/%EA%B8%B0%EC%A1%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A7%80-%EC%9D%B4%EC%8A%88)
